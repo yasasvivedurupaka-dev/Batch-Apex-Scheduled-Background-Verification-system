@@ -1,0 +1,1 @@
+Built a Trainer Background Verification System using Batch Apex and Scheduled Apex to periodically validate trainer data based on LinkedIn URL and background check status. Automated weekly batch execution using CRON expressions and sent verification reports to the CEO, improving data monitoring and operational efficiency.
